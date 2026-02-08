@@ -1,0 +1,2 @@
+# typescript-practica
+Tarea de PRÁCTICA DE TYPESCRIPT - UNIÓN, TUPLAS Y DESESTRUCTURACIÓN

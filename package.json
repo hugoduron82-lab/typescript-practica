@@ -1,0 +1,29 @@
+{
+  "name": "typescript-practica",
+  "version": "1.0.0",
+  "description": "Práctica de TypeScript - Unión, Tuplas y Desestructuración",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "practica",
+    "tuplas",
+    "desestructuracion",
+    "honduras",
+    "tegucigalpa"
+  ],
+  "author": "Hugo Durón",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
